@@ -1,0 +1,73 @@
+Portfolio Project: E-Commerce Fulfillment Logic 
+
+ 
+
+Target Website:  
+
+Yamibuy (Yami) 
+
+ 
+
+ Module: Shopping Cart / Checkout 
+
+ 
+
+Test Case ID: TC-001 
+
+ 
+
+Title: Verify visual separation and shipping logic for Direct vs. Third-Party items in Cart. 
+
+ 
+
+Description: This test verifies that when products from different fulfillment sources (Yami Direct and Marketplace Sellers) are added to the cart, the system correctly groups them and applies independent shipping thresholds. 
+
+ 
+
+Prerequisites: * User is not logged in (Guest session). 
+
+ 
+
+Browser: Chrome (latest version). 
+
+ 
+
+Test Data: 
+
+Item A (Direct): Herbal Tremella Soup base 80g "Sold by Yami." 
+
+Item B (3rd Party): Chong Kun Dang Slim 2g* 60 ea. "Sold by Korea Select Mall". 
+
+ 
+
+Execution Steps: 
+
+Navigate to yamibuy.com. 
+
+Search for Item A and click "Add to Cart." 
+
+Search for Item B and click "Add to Cart." 
+
+Click the Cart Icon in the top right header. 
+
+Observe the grouping of items in the shopping bag. 
+
+Observe the "Shipping Fee" or "Free Shipping Progress Bar" for each group. 
+
+ 
+
+Expected Results: 
+
+Item Grouping: Item A and Item B should be displayed in separate sections or clearly labeled with their respective sellers. 
+
+ 
+
+Shipping Logic: The "Free Shipping" progress bar for Yami items should only count the value of Item A. Item B should have its own separate shipping cost or rules displayed. 
+
+ 
+
+Accuracy: The "Grand Total" must be the sum of (Item A + Item B + Yami Shipping + 3rd Party Shipping).  
+
+ 
+
+Actual Result: "PASS" 
